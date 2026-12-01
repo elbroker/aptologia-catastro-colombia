@@ -1,0 +1,71 @@
+{
+ "slug": "catastro-altura",
+ "title_es": "Altura de las construcciones (catastro)",
+ "title_en": "Building heights (floors) from cadastral data, Colombia",
+ "desc_es": "Pisos promedio y reparto de las construcciones por número de pisos. Cobertura: país, departamento, ciudad, barrio. Fuente: UAECD, UAECD, IGAC y avisos.",
+ "url": "https://www.aptologia.com/estudios/catastro/pisos-ponderados/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pisos-ponderados/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Altura de las construcciones (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pisos-ponderados/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pisos-ponderados__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pisos-ponderados/bogota",
+   "rows": 933,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pisos-promedio__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pisos-promedio/colombia",
+   "rows": 773,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-1-2-pisos__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-1-2-pisos/colombia",
+   "rows": 771,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-3-5-pisos__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-3-5-pisos/colombia",
+   "rows": 771,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-6-9-pisos__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-6-9-pisos/colombia",
+   "rows": 771,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-10-pisos-o-mas__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-10-pisos-o-mas/colombia",
+   "rows": 771,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pisos-maximos__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pisos-maximos/bogota",
+   "rows": 1022,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 7,
+ "nrows": 5812
+}

@@ -1,0 +1,32 @@
+{
+ "slug": "informe-municipios-con-el-suelo-mas-caro-de-colombia-2026",
+ "title_es": "Los 20 municipios con el metro cuadrado de suelo más caro de Colombia",
+ "title_en": "The 20 Colombian municipalities with the most expensive land per m² (2026)",
+ "desc_es": "Ranking con datos del catastro: 20 lugares de 168 en Colombia. Cobertura: ciudad. Fuente: Catastro (UAECD, IGAC, Medellín) procesado por Aptología.",
+ "url": "https://www.aptologia.com/estudios/catastro/informe/municipios-con-el-suelo-mas-caro-de-colombia-2026",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/informe/municipios-con-el-suelo-mas-caro-de-colombia-2026",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "puesto",
+  "lugar",
+  "valor",
+  "n",
+  "periodo"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Los 20 municipios con el metro cuadrado de suelo más caro de Colombia [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/informe/municipios-con-el-suelo-mas-caro-de-colombia-2026. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "municipios-con-el-suelo-mas-caro-de-colombia-2026.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/informe/municipios-con-el-suelo-mas-caro-de-colombia-2026/datos.csv",
+   "rows": 20,
+   "header": "puesto,lugar,dentro_de,metrica,valor,n,periodo,fuente"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 20
+}

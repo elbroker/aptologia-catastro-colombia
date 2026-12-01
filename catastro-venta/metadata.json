@@ -1,0 +1,59 @@
+{
+ "slug": "catastro-venta",
+ "title_es": "Precio de venta frente al catastro (catastro)",
+ "title_en": "Asking sale prices compared with cadastral values, Colombia",
+ "desc_es": "Precio de venta por m², veces el avalúo catastral y veces el valor del suelo. Cobertura: país, departamento, ciudad, barrio. Fuente: Avisos recopilados por Aptología, UAECD, IGAC y avisos.",
+ "url": "https://www.aptologia.com/estudios/catastro/precio-venta-m2/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/precio-venta-m2/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Precio de venta frente al catastro (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/precio-venta-m2/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "precio-venta-m2__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/precio-venta-m2/colombia",
+   "rows": 180,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "precio-venta-m2-apartamento__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/precio-venta-m2-apartamento/colombia",
+   "rows": 106,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "precio-venta-apartamento__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/precio-venta-apartamento/colombia",
+   "rows": 106,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "veces-avaluo-catastral__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/veces-avaluo-catastral/bogota",
+   "rows": 451,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "veces-valor-suelo__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/veces-valor-suelo/colombia",
+   "rows": 30,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 5,
+ "nrows": 873
+}

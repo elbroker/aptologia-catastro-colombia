@@ -1,0 +1,77 @@
+{
+ "slug": "catastro-mercado",
+ "title_es": "Arriendo frente al catastro (catastro)",
+ "title_en": "Asking rents compared with cadastral values, Colombia",
+ "desc_es": "Arriendo mediano, arriendo por m², días publicado, rentabilidad bruta y avisos por cada mil predios. Cobertura: país, departamento, ciudad, barrio. Fuente: Avisos recopilados por Aptología, UAECD, IGAC y avisos.",
+ "url": "https://www.aptologia.com/estudios/catastro/arriendo-mediano/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/arriendo-mediano/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Arriendo frente al catastro (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/arriendo-mediano/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "arriendo-mediano__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/arriendo-mediano/colombia",
+   "rows": 73,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "arriendo-m2-mediano__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/arriendo-m2-mediano/colombia",
+   "rows": 73,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "dias-publicado-mediano__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/dias-publicado-mediano/colombia",
+   "rows": 73,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "dispersion-arriendo__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/dispersion-arriendo/colombia",
+   "rows": 73,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "avisos-arriendo__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/avisos-arriendo/colombia",
+   "rows": 73,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "avisos-por-mil-predios__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/avisos-por-mil-predios/colombia",
+   "rows": 22,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "rentabilidad-bruta-anual__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/rentabilidad-bruta-anual/colombia",
+   "rows": 70,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "meses-arriendo-por-m2-suelo__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/meses-arriendo-por-m2-suelo/colombia",
+   "rows": 11,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 8,
+ "nrows": 468
+}

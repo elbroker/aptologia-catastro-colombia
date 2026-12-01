@@ -1,0 +1,53 @@
+{
+ "slug": "catastro-antiguedad",
+ "title_es": "Antigüedad y construcción nueva (catastro)",
+ "title_en": "Building age and new construction from cadastral data, Colombia",
+ "desc_es": "Predios construidos desde 2015, antes de 1970 y cada año desde 1990, por barrio de Bogotá. Cobertura: ciudad, barrio. Fuente: UAECD.",
+ "url": "https://www.aptologia.com/estudios/catastro/pct-construido-desde-2015/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pct-construido-desde-2015/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Antigüedad y construcción nueva (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pct-construido-desde-2015/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pct-construido-desde-2015__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-construido-desde-2015/bogota",
+   "rows": 1019,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-construido-antes-1970__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-construido-antes-1970/bogota",
+   "rows": 1019,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "predios-construidos-desde-2015__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/predios-construidos-desde-2015/bogota",
+   "rows": 1019,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "predios-construidos-por-ano__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/predios-construidos-por-ano/bogota",
+   "rows": 36,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 4,
+ "nrows": 3093
+}

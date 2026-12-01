@@ -1,0 +1,59 @@
+{
+ "slug": "catastro-avaluo",
+ "title_es": "Avalúo catastral (catastro)",
+ "title_en": "Cadastral appraisal values and changes, Colombia",
+ "desc_es": "Avalúo catastral mediano, por m² de propiedad horizontal y su variación a 1 y 3 años. Cobertura: ciudad, barrio. Fuente: UAECD.",
+ "url": "https://www.aptologia.com/estudios/catastro/avaluo-mediano/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/avaluo-mediano/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Avalúo catastral (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/avaluo-mediano/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "avaluo-mediano__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/avaluo-mediano/bogota",
+   "rows": 937,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "variacion-avaluo-1-ano__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/variacion-avaluo-1-ano/bogota",
+   "rows": 928,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "variacion-avaluo-3-anos__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/variacion-avaluo-3-anos/bogota",
+   "rows": 921,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "avaluo-m2-ph__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/avaluo-m2-ph/bogota",
+   "rows": 712,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "avaluo-vivienda-mediano__medellin.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/avaluo-vivienda-mediano/medellin",
+   "rows": 247,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 5,
+ "nrows": 3745
+}

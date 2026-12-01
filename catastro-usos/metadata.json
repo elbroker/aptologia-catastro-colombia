@@ -1,0 +1,47 @@
+{
+ "slug": "catastro-usos",
+ "title_es": "Usos del suelo (catastro)",
+ "title_en": "Land use from cadastral data, Colombia",
+ "desc_es": "Porcentaje de predios residenciales, comerciales y lotes sin construir. Cobertura: país, departamento, ciudad, barrio. Fuente: UAECD.",
+ "url": "https://www.aptologia.com/estudios/catastro/pct-predios-residenciales/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pct-predios-residenciales/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Usos del suelo (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pct-predios-residenciales/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pct-predios-residenciales__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-residenciales/colombia",
+   "rows": 7,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-comerciales__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-comerciales/colombia",
+   "rows": 7,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-lotes-sin-construir__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-lotes-sin-construir/colombia",
+   "rows": 7,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 3,
+ "nrows": 21
+}

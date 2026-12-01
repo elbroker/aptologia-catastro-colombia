@@ -1,0 +1,34 @@
+{
+ "slug": "catastro-ficha-medellin",
+ "title_es": "Ficha completa del catastro de Medellín",
+ "title_en": "Full cadastral profile of Medellín by neighborhood",
+ "desc_es": "Predios, usos, estrato, densidad, altura, valor del suelo y avalúo de vivienda de Medellín, barrio por barrio. Cobertura: ciudad, barrio. Fuente: Catastro de Medellín y avisos.",
+ "url": "https://www.aptologia.com/estudios/catastro/datos/medellin",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/datos/medellin",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Medellín, Colombia",
+ "citation": "Aptología (2026). Ficha completa del catastro de Medellín [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/datos/medellin. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "medellin.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/datos/medellin",
+   "rows": 77,
+   "header": "lugar,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 77
+}

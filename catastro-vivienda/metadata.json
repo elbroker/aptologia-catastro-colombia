@@ -1,0 +1,41 @@
+{
+ "slug": "catastro-vivienda",
+ "title_es": "Vivienda y densidad (catastro)",
+ "title_en": "Housing and density (horizontal property) from cadastral data, Colombia",
+ "desc_es": "Viviendas por hectárea y porcentaje de predios en propiedad horizontal, por ciudad y barrio (Bogotá, Medellín, Cartagena). Cobertura: ciudad, barrio. Fuente: UAECD.",
+ "url": "https://www.aptologia.com/estudios/catastro/pct-propiedad-horizontal/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pct-propiedad-horizontal/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Vivienda y densidad (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pct-propiedad-horizontal/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pct-propiedad-horizontal__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-propiedad-horizontal/bogota",
+   "rows": 1048,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "viviendas-por-hectarea__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/viviendas-por-hectarea/bogota",
+   "rows": 942,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 2,
+ "nrows": 1990
+}

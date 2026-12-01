@@ -1,0 +1,47 @@
+{
+ "slug": "catastro-informalidad",
+ "title_es": "Construcción informal (catastro)",
+ "title_en": "Informal construction from cadastral data, Colombia",
+ "desc_es": "Construcciones y terrenos informales según las capas del IGAC. Cobertura: país, departamento, ciudad, barrio. Fuente: IGAC.",
+ "url": "https://www.aptologia.com/estudios/catastro/pct-construcciones-informales/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pct-construcciones-informales/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Construcción informal (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pct-construcciones-informales/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pct-construcciones-informales__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-construcciones-informales/colombia",
+   "rows": 207,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "construcciones-informales__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/construcciones-informales/colombia",
+   "rows": 160,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "terrenos-informales__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/terrenos-informales/colombia",
+   "rows": 160,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 3,
+ "nrows": 527
+}

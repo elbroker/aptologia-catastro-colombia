@@ -1,0 +1,65 @@
+{
+ "slug": "catastro-estrato",
+ "title_es": "Estrato (catastro)",
+ "title_en": "Socioeconomic stratum of parcels from cadastral data, Colombia",
+ "desc_es": "Porcentaje de predios en cada estrato (1 a 6), por barrio de Bogotá. Cobertura: ciudad, barrio. Fuente: UAECD.",
+ "url": "https://www.aptologia.com/estudios/catastro/pct-predios-estrato-1/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/pct-predios-estrato-1/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Estrato (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/pct-predios-estrato-1/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "pct-predios-estrato-1__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-1/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-estrato-2__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-2/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-estrato-3__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-3/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-estrato-4__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-4/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-estrato-5__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-5/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "pct-predios-estrato-6__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/pct-predios-estrato-6/bogota",
+   "rows": 944,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 6,
+ "nrows": 5664
+}

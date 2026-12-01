@@ -1,0 +1,29 @@
+{
+ "slug": "informe-cuanto-se-construye-cada-ano-en-bogota-2026",
+ "title_es": "Cuánto se construye cada año en Bogotá (1990-2025)",
+ "title_en": "How much is built each year in Bogotá (1990-2025)",
+ "desc_es": "Ranking con datos del catastro: serie anual en Bogotá. Cobertura: barrio. Fuente: Catastro (UAECD, IGAC, Medellín) procesado por Aptología.",
+ "url": "https://www.aptologia.com/estudios/catastro/informe/cuanto-se-construye-cada-ano-en-bogota-2026",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/informe/cuanto-se-construye-cada-ano-en-bogota-2026",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "periodo",
+  "valor"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Cuánto se construye cada año en Bogotá (1990-2025) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/informe/cuanto-se-construye-cada-ano-en-bogota-2026. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "cuanto-se-construye-cada-ano-en-bogota-2026.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/informe/cuanto-se-construye-cada-ano-en-bogota-2026/datos.csv",
+   "rows": 36,
+   "header": "lugar,metrica,periodo,valor"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 36
+}

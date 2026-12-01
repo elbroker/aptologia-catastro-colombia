@@ -1,0 +1,32 @@
+{
+ "slug": "informe-barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026",
+ "title_es": "Los 20 barrios de Bogotá donde se pide más sobre el avalúo catastral",
+ "title_en": "The 20 Bogotá neighborhoods where asking prices exceed cadastral appraisal the most (2026)",
+ "desc_es": "Ranking con datos del catastro: 20 lugares de 450 en Bogotá. Cobertura: barrio. Fuente: Catastro (UAECD, IGAC, Medellín) procesado por Aptología.",
+ "url": "https://www.aptologia.com/estudios/catastro/informe/barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/informe/barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "puesto",
+  "lugar",
+  "valor",
+  "n",
+  "periodo"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Los 20 barrios de Bogotá donde se pide más sobre el avalúo catastral [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/informe/barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/informe/barrios-de-bogota-donde-se-pide-mas-sobre-el-avaluo-2026/datos.csv",
+   "rows": 20,
+   "header": "puesto,lugar,dentro_de,metrica,valor,n,periodo,fuente"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 20
+}

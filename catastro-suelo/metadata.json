@@ -1,0 +1,53 @@
+{
+ "slug": "catastro-suelo",
+ "title_es": "Valor del suelo (catastro)",
+ "title_en": "Land value per m² from cadastral data, Colombia",
+ "desc_es": "Valor de referencia del m² de suelo y su variación anual, por municipio y barrio. Cobertura: país, departamento, ciudad, barrio. Fuente: UAECD, IGAC y avisos, UAECD, IGAC.",
+ "url": "https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Valor del suelo (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "valor-suelo-m2__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/valor-suelo-m2/colombia",
+   "rows": 169,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "variacion-valor-suelo-1-ano__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/variacion-valor-suelo-1-ano/bogota",
+   "rows": 943,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "variacion-valor-suelo-2-anos__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/variacion-valor-suelo-2-anos/bogota",
+   "rows": 942,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "anos-desde-actualizacion-catastral__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/anos-desde-actualizacion-catastral/colombia",
+   "rows": 746,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 4,
+ "nrows": 2800
+}

@@ -1,0 +1,34 @@
+{
+ "slug": "catastro-ficha-bogota",
+ "title_es": "Ficha completa del catastro de Bogotá",
+ "title_en": "Full cadastral profile of Bogotá by neighborhood",
+ "desc_es": "Todas las métricas del catastro y del mercado para Bogotá en un solo archivo, año por año. Cobertura: ciudad. Fuente: UAECD, IGAC y avisos.",
+ "url": "https://www.aptologia.com/estudios/catastro/datos/bogota",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/datos/bogota",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Ficha completa del catastro de Bogotá [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/datos/bogota. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/datos/bogota",
+   "rows": 237,
+   "header": "lugar,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 237
+}

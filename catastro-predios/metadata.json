@@ -1,0 +1,59 @@
+{
+ "slug": "catastro-predios",
+ "title_es": "Predios y construcciones (catastro)",
+ "title_en": "Parcels and buildings counts from cadastral data, Colombia",
+ "desc_es": "Número de predios y terrenos, año de construcción y área construida de vivienda. Cobertura: país, departamento, ciudad, barrio. Fuente: UAECD, IGAC.",
+ "url": "https://www.aptologia.com/estudios/catastro/predios/colombia",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/predios/colombia",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Predios y construcciones (catastro) [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/predios/colombia. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "predios__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/predios/colombia",
+   "rows": 7,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "ano-construccion-mediano__bogota.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/ano-construccion-mediano/bogota",
+   "rows": 1019,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "area-construida-vivienda__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/area-construida-vivienda/colombia",
+   "rows": 6,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "terrenos__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/terrenos/colombia",
+   "rows": 807,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  },
+  {
+   "name": "area-terreno-mediana__colombia.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/area-terreno-mediana/colombia",
+   "rows": 802,
+   "header": "lugar,nivel,metrica,segmento,periodo,valor,n,fuente"
+  }
+ ],
+ "nfiles": 5,
+ "nrows": 2641
+}

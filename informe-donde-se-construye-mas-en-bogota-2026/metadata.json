@@ -1,0 +1,32 @@
+{
+ "slug": "informe-donde-se-construye-mas-en-bogota-2026",
+ "title_es": "Dónde se construye más en Bogotá: los 20 barrios con más predios nuevos desde 2015",
+ "title_en": "Where Bogotá builds the most: 20 neighborhoods with most new parcels since 2015",
+ "desc_es": "Ranking con datos del catastro: 20 lugares de 1018 en Bogotá. Cobertura: barrio. Fuente: Catastro (UAECD, IGAC, Medellín) procesado por Aptología.",
+ "url": "https://www.aptologia.com/estudios/catastro/informe/donde-se-construye-mas-en-bogota-2026",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/informe/donde-se-construye-mas-en-bogota-2026",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "variables": [
+  "puesto",
+  "lugar",
+  "valor",
+  "n",
+  "periodo"
+ ],
+ "temporal": "2026-11-14",
+ "spatial": "Bogotá, Colombia",
+ "citation": "Aptología (2026). Dónde se construye más en Bogotá: los 20 barrios con más predios nuevos desde 2015 [dataset]. Aptología, Bogotá, Colombia. https://www.aptologia.com/estudios/catastro/informe/donde-se-construye-mas-en-bogota-2026. Licencia CC BY 4.0.",
+ "files": [
+  {
+   "name": "donde-se-construye-mas-en-bogota-2026.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/informe/donde-se-construye-mas-en-bogota-2026/datos.csv",
+   "rows": 20,
+   "header": "puesto,lugar,dentro_de,metrica,valor,n,periodo,fuente"
+  }
+ ],
+ "nfiles": 1,
+ "nrows": 20
+}
