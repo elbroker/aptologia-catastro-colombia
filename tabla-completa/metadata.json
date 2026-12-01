@@ -1,0 +1,48 @@
+{
+ "slug": "catastro-metricas-colombia",
+ "title_es": "Catastro de Colombia en una tabla: 174 métricas por municipio y por barrio de Bogotá y Medellín (Aptología, corte 2026-11-14)",
+ "title_en": "Colombian cadastre in one table: 174 metrics by municipality and by neighborhood of Bogotá and Medellín (Aptología, 2026-11-14)",
+ "url": "https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia",
+ "desc_es": "Todas las métricas de catastro que publica Aptología por municipio de Colombia y barrio de Bogotá y Medellín, en una tabla.",
+ "links": [
+  "https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia",
+  "https://www.aptologia.com/estudios/catastro/datos/bogota",
+  "https://www.aptologia.com/estudios/catastro/datos/medellin",
+  "https://www.aptologia.com/datos",
+  "https://www.aptologia.com/datos/metodologia"
+ ],
+ "files": [
+  {
+   "name": "catastro_colombia_metricas.parquet",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/<metrica>/<colombia|bogota|medellin>",
+   "rows": 49201,
+   "header": "parquet"
+  },
+  {
+   "name": "catastro_colombia_metricas.csv",
+   "source": "https://www.aptologia.com/estudios/catastro/csv/<metrica>/<colombia|bogota|medellin>",
+   "rows": 49201,
+   "header": "csv"
+  }
+ ],
+ "nfiles": 2,
+ "nrows": 49201,
+ "temporal": "2026-11-14",
+ "spatial": "Colombia",
+ "citation": "Aptología (2026). Catastro de Colombia en una tabla: 174 métricas por municipio y por barrio de Bogotá y Medellín (Aptología, corte 2026-11-14). https://www.aptologia.com/estudios/catastro/valor-suelo-m2/colombia. CC BY 4.0.",
+ "variables": [
+  "lugar",
+  "nivel",
+  "metrica",
+  "segmento",
+  "periodo",
+  "valor",
+  "n",
+  "fuente",
+  "archivo_metrica",
+  "ambito",
+  "url_origen",
+  "pagina"
+ ],
+ "catastro": true
+}
